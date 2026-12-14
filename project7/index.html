@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+		<title>VC Decoded - Home</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="A plain-English guide to venture capital: how VC funding works, the stages of a startup, and the words investors use.">
+		<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body id="top">
+		<div class="progress-bar" id="progress-bar"></div>
+		<header class="site-header">
+			<a href="#main" class="skip">Skip to main content</a>
+			<nav aria-label="Main">
+				<a href="index.html" class="brand"><span class="brand-mark">VC</span> Decoded</a>
+				<!-- hamburger button: only visible on small screens, opens the menu with script.js -->
+				<button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu" onclick="toggleMenu();">
+					<span class="bar bar1"></span>
+					<span class="bar bar2"></span>
+					<span class="bar bar3"></span>
+					<span class="menu-text">Menu</span>
+				</button>
+				<ul class="nav-menu" id="nav-menu">
+					<li><a href="index.html" class="current" aria-current="page">Home</a></li>
+					<li class="has-dropdown">
+						<a href="how-investors-decide.html" class="drop-link">How Investors Decide</a>
+						<ul class="dropdown">
+							<li><a href="how-investors-decide.html#team">The Team</a></li>
+							<li><a href="how-investors-decide.html#market">The Market</a></li>
+							<li><a href="how-investors-decide.html#product">The Product</a></li>
+							<li><a href="how-investors-decide.html#traction">Traction</a></li>
+							<li><a href="how-investors-decide.html#scorecard">Be the VC Scorecard</a></li>
+						</ul>
+					</li>
+					<li class="has-dropdown">
+						<a href="real-world-cases.html" class="drop-link">Real-World Cases</a>
+						<ul class="dropdown dropdown-right">
+							<li><a href="real-world-cases.html#google">Google</a></li>
+							<li><a href="real-world-cases.html#airbnb">Airbnb</a></li>
+							<li><a href="real-world-cases.html#theranos">Theranos</a></li>
+							<li><a href="real-world-cases.html#compare">Side by Side</a></li>
+							<li><a href="real-world-cases.html#quiz">Quick Check Quiz</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>
+		</header>
+		<main id="main">
+			<section class="hero">
+				<div class="container">
+					<div class="hero-text">
+						<p class="eyebrow">Venture capital, explained</p>
+						<h1>What Is Venture Capital?</h1>
+						<p>A clear explanation of how VC works, the real framework investors use to evaluate a startup, and real-world examples of that framework playing out.</p>
+						<a href="how-investors-decide.html" class="button">See how investors decide</a>
+						<a href="real-world-cases.html" class="button button-outline">Read the real cases</a>
+					</div>
+					<div class="hero-image">
+						<img src="images/home-hero.jpg" alt="Colleagues meeting around a table with laptops and papers" width="1000" height="666">
+					</div>
+				</div>
+			</section>
+
+			<div class="ticker">
+				<p>Equity &middot; Valuation &middot; Term Sheet &middot; Cap Table &middot; Dilution &middot; SAFE &middot; Pre-Seed &middot; Series A &middot; Limited Partners &middot; Carried Interest &middot; Due Diligence &middot; Unicorn &middot; IPO &middot; Exit</p>
+			</div>
+
+			<section>
+				<div class="container">
+					<p class="eyebrow">The basics</p>
+					<h2>A Risky Bet Someone Was Willing to Fund</h2>
+					<p class="lead">Every major tech company you use today — the app you order food from, the tool you use for group projects, the platform you scroll during study breaks — started the same way: as a risky bet that someone was willing to fund before anyone else believed in it. That’s venture capital.</p>
+					<p>VC firms raise money from institutional investors (pension funds, university endowments, wealthy individuals) and place it into early-stage startups in exchange for equity, betting that a handful of those companies will grow big enough to make up for the many that won’t.</p>
+					<p>This isn’t like a bank loan. A startup that takes venture money isn’t expected to pay it back in monthly installments — the investor is betting on the company’s equity becoming worth far more later, usually when the company gets acquired or goes public. That structure is what makes venture capital such a high-risk, high-reward game, for founders and investors alike.</p>
+
+					<div class="table-wrap">
+						<table>
+							<caption>Bank loan vs. venture capital</caption>
+							<thead>
+								<tr>
+									<th scope="col">Question</th>
+									<th scope="col">Bank Loan</th>
+									<th scope="col">Venture Capital</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<th scope="row">What does the founder give up?</th>
+									<td>Nothing but interest — the founder keeps full ownership</td>
+									<td>A share of the company (equity)</td>
+								</tr>
+								<tr>
+									<th scope="row">How is it paid back?</th>
+									<td>Fixed payments that start right away</td>
+									<td>No repayments — investors make money only if the company is sold or goes public</td>
+								</tr>
+								<tr>
+									<th scope="row">What if the company fails?</th>
+									<td>The debt is still owed</td>
+									<td>The investor loses their money</td>
+								</tr>
+								<tr>
+									<th scope="row">What does the funder want?</th>
+									<td>Steady, predictable cash flow</td>
+									<td>Very fast growth and a very large outcome</td>
+								</tr>
+								<tr>
+									<th scope="row">Best fit</th>
+									<td>Stable businesses like a restaurant or a shop</td>
+									<td>High-risk, high-growth startups</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</section>
+
+			<section class="light">
+				<div class="container">
+					<div class="row">
+						<div class="col-text">
+							<p class="eyebrow">Funding stages</p>
+							<h2>How the Industry Is Structured</h2>
+							<p>Venture funding usually happens in stages, each one meant to fund the company until it hits its next major milestone. Early rounds are smaller and riskier; later rounds are larger and go to companies that have already proven something. A pre-seed or seed round might fund a founder turning an idea into a working product. A Series A is usually raised once a company has some early traction and needs money to grow it. Later rounds — Series B, C, and beyond — fund companies that are scaling a business model that’s already working.</p>
+							<p>Very few companies raise all the way through; most either get acquired, shut down, or reach profitability and stop needing outside funding.</p>
+						</div>
+						<div class="col-image">
+							<img src="images/funding-stages.png" alt="Bar graphic showing the funding stages from pre-seed and seed through Series A, B, C and an exit, each round larger than the last" width="800" height="450">
+						</div>
+					</div>
+					<ol class="stage-grid">
+						<li class="card">
+							<span class="step">1</span>
+							<h3>Pre-Seed and Seed</h3>
+							<p>Funds a founder turning an idea into a working product. Often comes from angel investors, accelerators like Y Combinator, or small seed funds.</p>
+						</li>
+						<li class="card">
+							<span class="step">2</span>
+							<h3>Series A</h3>
+							<p>Raised once a company has some early traction and needs money to grow it — usually the first round led by a traditional VC firm.</p>
+						</li>
+						<li class="card">
+							<span class="step">3</span>
+							<h3>Series B</h3>
+							<p>Funds a company that is scaling a business model that’s already working: more hires, new markets, bigger sales teams.</p>
+						</li>
+						<li class="card">
+							<span class="step">4</span>
+							<h3>Series C and Beyond</h3>
+							<p>Later rounds that keep funding a company as it grows, sometimes to prepare it for an acquisition or a public listing.</p>
+						</li>
+						<li class="card card-gold">
+							<span class="step">5</span>
+							<h3>The Exit</h3>
+							<p>Investors finally get paid when the company is acquired or goes public. Many companies never reach this step.</p>
+						</li>
+					</ol>
+				</div>
+			</section>
+
+			<section>
+				<div class="container">
+					<div class="row">
+						<div class="col-text">
+							<p class="eyebrow">Following the money</p>
+							<h2>How Money Moves</h2>
+							<p>Investors put money into a VC fund, and the fund invests it in startups. When a startup is acquired or goes public, the returns flow back to the fund and then to its investors.</p>
+							<p>The investors in a fund are called <strong>limited partners (LPs)</strong> — pension funds, university endowments, foundations and wealthy families. The people at the VC firm who pick the startups and sit on their boards are the <strong>general partners (GPs)</strong>. A fund usually invests over its first few years and is built to last around ten years in total.</p>
+							<p>VC firms are traditionally paid with the “2 and 20” model: a yearly management fee of about 2% of the fund to run the firm, plus about 20% of the profits, called <strong>carried interest</strong>. That means the partners only make big money if the startups they pick become big winners.</p>
+						</div>
+						<div class="col-image">
+							<img src="images/money-flow.png" alt="Diagram showing money flowing from investors to a VC fund to startups, with returns flowing back when a startup is acquired or goes public" width="800" height="450">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="light reverse">
+				<div class="container">
+					<div class="row">
+						<div class="col-text">
+							<p class="eyebrow">The power law</p>
+							<h2>Why VCs Hunt for Home Runs</h2>
+							<p>Most startups that raise venture money never return it. Because of that, venture returns follow what investors call the <strong>power law</strong>: a tiny number of breakout winners produce most of a fund’s profits, and they have to be big enough to cover every loss.</p>
+							<p>That changes the question a VC asks. It isn’t “Will this company succeed?” but “Could this company become huge?” A business that will reliably grow into a solid, profitable company might be a great business — and still be a poor fit for venture capital, because it can’t pay for the misses.</p>
+							<p>It also explains the four-factor framework on the <a href="how-investors-decide.html">How Investors Decide</a> page: every factor is really a clue about whether a company could become one of those rare winners.</p>
+						</div>
+						<div class="col-image">
+							<figure>
+								<img src="images/power-law.png" alt="Bar chart of an illustrative fund of 20 startups: ten lose money, nine return between 1 and 5 times, and one breakout returns 40 times" width="800" height="450">
+								<figcaption>Illustrative example made for this site — not real fund data.</figcaption>
+							</figure>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section>
+				<div class="container">
+					<p class="eyebrow">Jargon decoded</p>
+					<h2>Words You’ll Hear in Every VC Conversation</h2>
+					<p class="lead">Click any term to open its plain-English definition.</p>
+					<div class="glossary">
+						<details>
+							<summary>Equity</summary>
+							<p>Ownership in a company. Instead of lending money, a VC trades its money for a percentage of the company’s shares.</p>
+						</details>
+						<details>
+							<summary>Valuation</summary>
+							<p>What a company is considered to be worth when it raises money. Pre-money is the value before the new investment; post-money is the value after it is added.</p>
+						</details>
+						<details>
+							<summary>Term Sheet</summary>
+							<p>A short, mostly non-binding document listing the key terms of an investment — how much, at what valuation, and what rights the investor gets — before the final legal papers are written.</p>
+						</details>
+						<details>
+							<summary>Cap Table</summary>
+							<p>Short for capitalization table: a spreadsheet that shows who owns what percentage of the company.</p>
+						</details>
+						<details>
+							<summary>Dilution</summary>
+							<p>When a company creates new shares to raise money, every existing owner’s percentage goes down. Owning 20% of a much bigger company can be worth more than owning 50% of a small one.</p>
+						</details>
+						<details>
+							<summary>SAFE</summary>
+							<p>A Simple Agreement for Future Equity, introduced by Y Combinator in 2013. The investor gives money now and receives shares later, usually when the company raises a priced round.</p>
+						</details>
+						<details>
+							<summary>Due Diligence</summary>
+							<p>The homework an investor does before signing: checking the product, the numbers, the market and the founders’ claims. Skipping it is a big part of the <a href="real-world-cases.html#theranos">Theranos</a> story.</p>
+						</details>
+						<details>
+							<summary>Unicorn</summary>
+							<p>A private startup valued at $1 billion or more. Investor Aileen Lee coined the term in 2013 because companies like that were so rare.</p>
+						</details>
+					</div>
+				</div>
+			</section>
+
+			<section class="light reverse">
+				<div class="container">
+					<div class="row">
+						<div class="col-text">
+							<p class="eyebrow">Why this site exists</p>
+							<h2>Between Too Abstract and Too Much Jargon</h2>
+							<p>Most explanations of venture capital either stay abstract (“investors fund risky companies”) or jump straight to jargon (SAFEs, cap tables, liquidation preferences) without ever explaining how an investor actually decides yes or no.</p>
+							<p>This site is meant to sit in between: a clear explanation of how VC works, the real framework investors use to evaluate a startup, and concrete, real-world examples of that framework playing out — both when it worked and when it spectacularly didn’t.</p>
+						</div>
+						<div class="col-image">
+							<img src="images/sand-hill-road.jpg" alt="Illustrated map of Silicon Valley showing tech company campuses" width="421" height="236">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section>
+				<div class="container">
+					<p class="eyebrow">Keep exploring</p>
+					<h2>Where to Go Next</h2>
+					<div class="next-grid">
+						<a href="how-investors-decide.html" class="next-card">
+							<h3>How Investors Decide</h3>
+							<p>The four things every VC looks at — team, market, product and traction — plus a scorecard where you play the investor.</p>
+							<span>Learn the framework &rarr;</span>
+						</a>
+						<a href="real-world-cases.html" class="next-card">
+							<h3>Real-World Cases</h3>
+							<p>Google, Airbnb and Theranos: one huge win, one famous miss, and one warning about skipping the framework.</p>
+							<span>Read the cases &rarr;</span>
+						</a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<a href="#top" class="to-top" id="to-top">&uarr; Top</a>
+
+		<footer>
+			<div class="container">
+				<div class="footer-cols">
+					<div class="footer-col">
+						<h2>VC Decoded</h2>
+						<p>A plain-English guide to how venture capital works, how investors decide, and what real deals can teach us.</p>
+					</div>
+					<div class="footer-col">
+						<h2>Explore</h2>
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="how-investors-decide.html">How Investors Decide</a></li>
+							<li><a href="real-world-cases.html">Real-World Cases</a></li>
+							<li><a href="#top">Back to top</a></li>
+						</ul>
+					</div>
+					<div class="footer-col">
+						<h2>About This Project</h2>
+						<p>Built by Saahil Kapoor for IST 263 at the Syracuse University iSchool. Charts and diagrams were made for this site; photo sources are listed in the project media file. This site is for learning, not investment advice.</p>
+					</div>
+				</div>
+				<p class="copyright">&copy; 2026 Saahil Kapoor. VC Decoded is a class project for IST 263.</p>
+			</div>
+		</footer>
+		<script src="script.js"></script>
+	</body>
+</html>

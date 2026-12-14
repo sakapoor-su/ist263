@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+		<title>VC Decoded - How Investors Decide</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="The four things every venture capitalist evaluates in a startup - team, market, product and traction - plus an interactive scorecard.">
+		<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body id="top">
+		<div class="progress-bar" id="progress-bar"></div>
+		<header class="site-header">
+			<a href="#main" class="skip">Skip to main content</a>
+			<nav aria-label="Main">
+				<a href="index.html" class="brand"><span class="brand-mark">VC</span> Decoded</a>
+				<!-- hamburger button: only visible on small screens, opens the menu with script.js -->
+				<button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu" onclick="toggleMenu();">
+					<span class="bar bar1"></span>
+					<span class="bar bar2"></span>
+					<span class="bar bar3"></span>
+					<span class="menu-text">Menu</span>
+				</button>
+				<ul class="nav-menu" id="nav-menu">
+					<li><a href="index.html">Home</a></li>
+					<li class="has-dropdown">
+						<a href="how-investors-decide.html" class="drop-link current" aria-current="page">How Investors Decide</a>
+						<ul class="dropdown">
+							<li><a href="how-investors-decide.html#team">The Team</a></li>
+							<li><a href="how-investors-decide.html#market">The Market</a></li>
+							<li><a href="how-investors-decide.html#product">The Product</a></li>
+							<li><a href="how-investors-decide.html#traction">Traction</a></li>
+							<li><a href="how-investors-decide.html#scorecard">Be the VC Scorecard</a></li>
+						</ul>
+					</li>
+					<li class="has-dropdown">
+						<a href="real-world-cases.html" class="drop-link">Real-World Cases</a>
+						<ul class="dropdown dropdown-right">
+							<li><a href="real-world-cases.html#google">Google</a></li>
+							<li><a href="real-world-cases.html#airbnb">Airbnb</a></li>
+							<li><a href="real-world-cases.html#theranos">Theranos</a></li>
+							<li><a href="real-world-cases.html#compare">Side by Side</a></li>
+							<li><a href="real-world-cases.html#quiz">Quick Check Quiz</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>
+		</header>
+		<main id="main">
+			<section class="dark page-banner">
+				<div class="container">
+					<div class="banner-text">
+						<p class="breadcrumb"><a href="index.html">Home</a> / How Investors Decide</p>
+						<p class="eyebrow">The framework</p>
+						<h1>How VCs Evaluate a Startup</h1>
+						<p>Ask ten different investors what they look for in a startup and you’ll get ten slightly different answers. But underneath the differences, almost every VC is evaluating the same four things: the team, the market, the product, and the traction.</p>
+						<a href="#scorecard" class="button">Try the scorecard</a>
+						<a href="real-world-cases.html" class="button button-outline">See it in real cases</a>
+					</div>
+					<div class="banner-image">
+						<img src="images/eval-banner.jpg" alt="Three people on stage during a panel discussion" width="1000" height="562">
+					</div>
+				</div>
+			</section>
+
+			<section>
+				<div class="container">
+					<div class="layout">
+						<div class="main-column">
+							<p class="eyebrow">Team &middot; Market &middot; Product &middot; Traction</p>
+							<h2>The Four Things Every Investor Is Actually Looking At</h2>
+							<p class="lead">Understanding these four factors gives you a real framework for looking at any startup — and it’s the same framework applied to the real examples on the <a href="real-world-cases.html">Real-World Cases</a> page.</p>
+
+							<div class="factor-grid">
+								<article class="factor" id="team">
+									<div class="factor-photo">
+										<img src="images/team.jpg" alt="A business team presenting in an office around a conference table" width="700" height="466">
+									</div>
+									<div class="factor-body">
+										<span class="tag">Factor 1</span>
+										<h2>The Team</h2>
+										<p>Early-stage investing is really a bet on people before it’s a bet on a product, because the product will almost certainly change. Investors look for founders who deeply understand the problem they’re solving, usually because they’ve lived it themselves, and who can show they’re capable of learning fast and adapting when their first idea doesn’t work. A strong team doesn’t guarantee success, but a weak one is often enough to pass on an otherwise interesting idea.</p>
+										<h3>Questions investors ask</h3>
+										<ul>
+											<li>Why is this team the right one to solve this problem?</li>
+											<li>Have the founders worked together before?</li>
+											<li>How fast do they learn when something fails?</li>
+										</ul>
+									</div>
+								</article>
+
+								<article class="factor" id="market">
+									<div class="factor-photo">
+										<img src="images/market.jpg" alt="A large crowd of people crossing a busy city street" width="547" height="364">
+									</div>
+									<div class="factor-body">
+										<span class="tag">Factor 2</span>
+										<h2>The Market</h2>
+										<p>A great team building a product for a market that’s too small will still struggle to build a venture-scale company. Investors ask how big the opportunity actually is, and — just as importantly — how it’s likely to grow. A market that’s small today but expanding quickly is often more attractive than one that’s already large but stagnant, because early-stage VCs are betting on where things are headed, not where they are.</p>
+										<h3>Questions investors ask</h3>
+										<ul>
+											<li>How many customers have this problem, and how badly?</li>
+											<li>Is the market growing, shrinking or brand new?</li>
+											<li>Could this become a billion-dollar company?</li>
+										</ul>
+									</div>
+								</article>
+
+								<article class="factor" id="product">
+									<div class="factor-photo">
+										<img src="images/product.jpg" alt="Hands holding a phone and tablet beside a laptop, all showing an app dashboard" width="502" height="335">
+									</div>
+									<div class="factor-body">
+										<span class="tag">Factor 3</span>
+										<h2>The Product</h2>
+										<p>At the early stage, the product doesn’t need to be finished — it needs to show that the team can actually build something people want. Investors look at how quickly a team ships, how they respond to user feedback, and whether the product solves the problem in a way that’s meaningfully better than existing alternatives, not just marginally different.</p>
+										<h3>Questions investors ask</h3>
+										<ul>
+											<li>Do users love it, or just like it?</li>
+											<li>Is it clearly better than what exists today?</li>
+											<li>How fast does the team ship improvements?</li>
+										</ul>
+									</div>
+								</article>
+
+								<article class="factor" id="traction">
+									<div class="factor-photo">
+										<img src="images/traction-chart.jpg" alt="Chart with a rising line and bars trending upward" width="537" height="358">
+									</div>
+									<div class="factor-body">
+										<span class="tag">Factor 4</span>
+										<h2>Traction</h2>
+										<p>Traction is the evidence that the first three things are actually working. That can look like user growth, revenue, retention, or even just a waitlist that’s growing on its own. Investors don’t expect huge numbers this early, but they do look for a trend line moving in the right direction, and evidence that people are engaging with the product because they genuinely want to, not because someone asked them to try it out.</p>
+										<h3>Questions investors ask</h3>
+										<ul>
+											<li>Is usage or revenue growing month over month?</li>
+											<li>Do users come back on their own?</li>
+											<li>Are customers paying, or just signing up?</li>
+										</ul>
+									</div>
+								</article>
+							</div>
+
+							<div class="callout">
+								<h3>Putting It Together</h3>
+								<p>None of these four factors work in isolation — a strong team can sometimes make up for early weaknesses elsewhere, and strong traction can make investors overlook gaps in the pitch. The <a href="real-world-cases.html">Real-World Cases</a> page puts this exact framework to the test against three real, documented VC decisions.</p>
+							</div>
+						</div>
+
+						<aside class="sidebar">
+							<h2>Investor Checklist</h2>
+							<ul class="checklist">
+								<li><a href="#team">Team</a><span>Who is building this?</span></li>
+								<li><a href="#market">Market</a><span>How big could it get?</span></li>
+								<li><a href="#product">Product</a><span>Is it actually good?</span></li>
+								<li><a href="#traction">Traction</a><span>Is it working?</span></li>
+								<li><a href="#flags">Red Flags</a><span>What makes a VC walk away?</span></li>
+								<li><a href="#scorecard">Be the VC</a><span>Score a startup yourself</span></li>
+							</ul>
+							<p><strong>Tip:</strong> if any one of the four answers is “no,” most investors pass — even when the other three look great.</p>
+						</aside>
+					</div>
+				</div>
+			</section>
+
+			<section class="light" id="flags">
+				<div class="container">
+					<p class="eyebrow">Green flags and red flags</p>
+					<h2>What Gets a Yes, and What Gets a Pass</h2>
+					<p class="lead">Investors see thousands of pitches a year, so they learn to spot patterns quickly. Here is what tends to push a decision one way or the other for each part of the framework.</p>
+					<div class="table-wrap">
+						<table>
+							<caption>Green flags and red flags by factor</caption>
+							<thead>
+								<tr>
+									<th scope="col">Factor</th>
+									<th scope="col">Green Flag</th>
+									<th scope="col">Red Flag</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<th scope="row">Team</th>
+									<td>Founders with deep, firsthand experience of the problem</td>
+									<td>A team that can’t explain why they are the ones to build this</td>
+								</tr>
+								<tr>
+									<th scope="row">Market</th>
+									<td>A large or fast-growing market with a clear customer</td>
+									<td>A market too small to support a venture-scale company</td>
+								</tr>
+								<tr>
+									<th scope="row">Product</th>
+									<td>Users who would be upset if the product disappeared</td>
+									<td>A product that is only slightly different from existing options</td>
+								</tr>
+								<tr>
+									<th scope="row">Traction</th>
+									<td>Steady growth driven by word of mouth</td>
+									<td>Growth that depends on paid ads or a few friendly customers</td>
+								</tr>
+								<tr>
+									<th scope="row">Verification</th>
+									<td>Founders who welcome due diligence and share real data</td>
+									<td>Secrecy and claims nobody outside the company can check</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</section>
+
+			<section id="scorecard">
+				<div class="container">
+					<p class="eyebrow">Interactive</p>
+					<h2>Be the VC: Score a Startup</h2>
+					<p class="lead">Read the pitch below, rate each of the four factors from 1 (weak) to 5 (strong), and see what decision your scores add up to.</p>
+					<div class="scorecard">
+						<div class="pitch">
+							<h3>The Pitch: StudyStack</h3>
+							<p>StudyStack is an app that turns recorded lectures into flashcards and practice quizzes. It was started by two students who built the first version for their own exams. <em>(This startup is made up for this exercise.)</em></p>
+							<ul>
+								<li>About 4,000 students across three campuses use it</li>
+								<li>Usage is growing around 15% a month, almost all by word of mouth</li>
+								<li>Only a few hundred students pay for the premium plan</li>
+								<li>Big study-app companies could copy the main feature</li>
+								<li>The founders are asking for a $1 million seed round</li>
+							</ul>
+						</div>
+						<form class="score-form" action="#" onsubmit="scoreStartup(); return false;">
+							<fieldset>
+								<legend>Your scores</legend>
+								<div class="slider">
+									<label for="team-score">Team:</label> <output id="team-score-value" for="team-score">3 / 5</output>
+									<input type="range" id="team-score" name="team-score" min="1" max="5" value="3" oninput="showValue('team-score');">
+								</div>
+								<div class="slider">
+									<label for="market-score">Market:</label> <output id="market-score-value" for="market-score">3 / 5</output>
+									<input type="range" id="market-score" name="market-score" min="1" max="5" value="3" oninput="showValue('market-score');">
+								</div>
+								<div class="slider">
+									<label for="product-score">Product:</label> <output id="product-score-value" for="product-score">3 / 5</output>
+									<input type="range" id="product-score" name="product-score" min="1" max="5" value="3" oninput="showValue('product-score');">
+								</div>
+								<div class="slider">
+									<label for="traction-score">Traction:</label> <output id="traction-score-value" for="traction-score">3 / 5</output>
+									<input type="range" id="traction-score" name="traction-score" min="1" max="5" value="3" oninput="showValue('traction-score');">
+								</div>
+							</fieldset>
+							<button type="submit">Make my decision</button>
+							<div class="result" id="result" aria-live="polite"></div>
+						</form>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<a href="#top" class="to-top" id="to-top">&uarr; Top</a>
+
+		<footer>
+			<div class="container">
+				<div class="footer-cols">
+					<div class="footer-col">
+						<h2>VC Decoded</h2>
+						<p>A plain-English guide to how venture capital works, how investors decide, and what real deals can teach us.</p>
+					</div>
+					<div class="footer-col">
+						<h2>Explore</h2>
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="how-investors-decide.html">How Investors Decide</a></li>
+							<li><a href="real-world-cases.html">Real-World Cases</a></li>
+							<li><a href="#top">Back to top</a></li>
+						</ul>
+					</div>
+					<div class="footer-col">
+						<h2>About This Project</h2>
+						<p>Built by Saahil Kapoor for IST 263 at the Syracuse University iSchool. Charts and diagrams were made for this site; photo sources are listed in the project media file. This site is for learning, not investment advice.</p>
+					</div>
+				</div>
+				<p class="copyright">&copy; 2026 Saahil Kapoor. VC Decoded is a class project for IST 263.</p>
+			</div>
+		</footer>
+		<script src="script.js"></script>
+	</body>
+</html>

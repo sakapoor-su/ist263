@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+		<title>VC Decoded - Real-World Cases</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Google, Airbnb and Theranos: three real venture capital decisions, run through the investor evaluation framework.">
+		<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body id="top">
+		<div class="progress-bar" id="progress-bar"></div>
+		<header class="site-header">
+			<a href="#main" class="skip">Skip to main content</a>
+			<nav aria-label="Main">
+				<a href="index.html" class="brand"><span class="brand-mark">VC</span> Decoded</a>
+				<!-- hamburger button: only visible on small screens, opens the menu with script.js -->
+				<button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu" onclick="toggleMenu();">
+					<span class="bar bar1"></span>
+					<span class="bar bar2"></span>
+					<span class="bar bar3"></span>
+					<span class="menu-text">Menu</span>
+				</button>
+				<ul class="nav-menu" id="nav-menu">
+					<li><a href="index.html">Home</a></li>
+					<li class="has-dropdown">
+						<a href="how-investors-decide.html" class="drop-link">How Investors Decide</a>
+						<ul class="dropdown">
+							<li><a href="how-investors-decide.html#team">The Team</a></li>
+							<li><a href="how-investors-decide.html#market">The Market</a></li>
+							<li><a href="how-investors-decide.html#product">The Product</a></li>
+							<li><a href="how-investors-decide.html#traction">Traction</a></li>
+							<li><a href="how-investors-decide.html#scorecard">Be the VC Scorecard</a></li>
+						</ul>
+					</li>
+					<li class="has-dropdown">
+						<a href="real-world-cases.html" class="drop-link current" aria-current="page">Real-World Cases</a>
+						<ul class="dropdown dropdown-right">
+							<li><a href="real-world-cases.html#google">Google</a></li>
+							<li><a href="real-world-cases.html#airbnb">Airbnb</a></li>
+							<li><a href="real-world-cases.html#theranos">Theranos</a></li>
+							<li><a href="real-world-cases.html#compare">Side by Side</a></li>
+							<li><a href="real-world-cases.html#quiz">Quick Check Quiz</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>
+		</header>
+		<main id="main">
+			<section class="dark page-banner">
+				<div class="container">
+					<div class="banner-text">
+						<p class="breadcrumb"><a href="index.html">Home</a> / Real-World Cases</p>
+						<p class="eyebrow">Case studies</p>
+						<h1>When VCs Got It Right (and Wrong)</h1>
+						<p>Three real, documented VC decisions — one that paid off enormously, one that famously missed, and one that shows what happens when the evaluation framework gets ignored. Each case applies the framework from <a href="how-investors-decide.html" class="banner-link">How Investors Decide</a>.</p>
+						<a href="#compare" class="button">Compare all three</a>
+						<a href="#quiz" class="button button-outline">Take the quiz</a>
+					</div>
+					<div class="banner-image">
+						<img src="images/cases-banner.jpg" alt="A team brainstorming with sticky notes around a table and whiteboard" width="1000" height="562">
+					</div>
+				</div>
+			</section>
+
+			<section class="light">
+				<div class="container">
+					<p class="eyebrow">Three decisions</p>
+					<h2>The Hit, the Miss, and the Warning</h2>
+					<div class="case-grid">
+						<article class="case-card">
+							<img src="images/google.jpg" alt="Google co-founders Sergey Brin and Larry Page speaking at an event" width="640" height="480">
+							<div class="case-body">
+								<span class="tag tag-hit">The Hit</span>
+								<h3>Google</h3>
+								<p>Two Stanford PhD students, a better search algorithm, and no business model yet. Two top firms invested $25 million anyway.</p>
+								<a href="#google">Read the Google case &darr;</a>
+							</div>
+						</article>
+						<article class="case-card">
+							<img src="images/airbnb.jpg" alt="Airbnb co-founder Brian Chesky speaking on stage" width="572" height="429">
+							<div class="case-body">
+								<span class="tag tag-miss">The Miss</span>
+								<h3>Airbnb</h3>
+								<p>Around a dozen investors passed on a $150,000 round because they didn’t believe people would stay in strangers’ homes.</p>
+								<a href="#airbnb">Read the Airbnb case &darr;</a>
+							</div>
+						</article>
+						<article class="case-card">
+							<img src="images/theranos.jpg" alt="Portrait of Elizabeth Holmes, founder of Theranos" width="635" height="476">
+							<div class="case-body">
+								<span class="tag tag-fraud">The Warning</span>
+								<h3>Theranos</h3>
+								<p>Roughly $700 million raised on technology that nobody outside the company was able to verify.</p>
+								<a href="#theranos">Read the Theranos case &darr;</a>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section class="case-detail" id="google">
+				<div class="container">
+					<div class="case-row">
+						<div class="case-text">
+							<span class="tag tag-hit">Case 1 &middot; The Hit</span>
+							<h2>Google: Betting on the Team Before the Business Model</h2>
+							<p>In 1999, Google wasn’t much more than two Stanford PhD students, a search algorithm called PageRank, and no real revenue model yet. Sequoia Capital and Kleiner Perkins still led a $25 million round into the company, with Sequoia’s Michael Moritz and Kleiner’s John Doerr joining the board. Moritz later said he believed Google could become “the gold standard for search on the internet.”</p>
+							<p>That bet was almost entirely a bet on the team and the technology — the business model (search advertising) didn’t really exist yet. It’s a clean example of investors weighing the “team” and “product” factors heavily even when the “traction” and clear path to revenue weren’t fully there yet.</p>
+							<h3>Through the Framework</h3>
+							<ul class="lens">
+								<li><strong>Team: strong</strong>Two deeply technical founders who had been working on search for years.</li>
+								<li><strong>Market: big but crowded</strong>Plenty of search engines already existed.</li>
+								<li><strong>Product: clearly better</strong>PageRank gave noticeably more useful results.</li>
+								<li><strong>Traction: growing users</strong>Fast-growing usage, but very little revenue.</li>
+							</ul>
+						</div>
+						<div class="timeline-box">
+							<h3>Google Timeline</h3>
+							<ol class="timeline">
+								<li><strong>1996</strong>Larry Page and Sergey Brin start the research project that becomes Google at Stanford.</li>
+								<li><strong>1998</strong>Google is incorporated after a $100,000 check from Sun Microsystems co-founder Andy Bechtolsheim.</li>
+								<li><strong>1999</strong>Sequoia Capital and Kleiner Perkins lead a $25 million round.</li>
+								<li><strong>2000</strong>AdWords launches, creating the search-advertising business model.</li>
+								<li><strong>2004</strong>Google goes public.</li>
+							</ol>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="case-detail" id="airbnb">
+				<div class="container">
+					<div class="case-row">
+						<div class="case-text">
+							<span class="tag tag-miss">Case 2 &middot; The Miss</span>
+							<h2>Airbnb: When Investors Misjudge the Market</h2>
+							<p>In 2008, Brian Chesky and his co-founders tried to raise $150,000 for Airbnb at a $1.5 million valuation. According to Chesky’s own account, they were turned down by around a dozen investors, several of whom said they simply didn’t believe the market was there — who would actually pay to stay in a stranger’s home? Fred Wilson, a well-known investor who passed, later called it a mistake he still thinks about.</p>
+							<p>Airbnb eventually raised a small amount from Y Combinator and grew into a company worth tens of billions of dollars. The lesson isn’t that these investors were bad at their jobs — it’s that market-size judgments are genuinely hard to make this early, and even experienced VCs get them wrong in both directions.</p>
+							<h3>Through the Framework</h3>
+							<ul class="lens">
+								<li><strong>Team: questioned</strong>Designers, not hotel or travel experts.</li>
+								<li><strong>Market: misjudged</strong>The factor most investors got wrong.</li>
+								<li><strong>Product: early but working</strong>A simple site that people were already using.</li>
+								<li><strong>Traction: small</strong>Bookings spiked around big events, then dipped.</li>
+							</ul>
+						</div>
+						<div class="timeline-box">
+							<h3>Airbnb Timeline</h3>
+							<ol class="timeline">
+								<li><strong>2007</strong>The founders rent air mattresses in their San Francisco apartment during a design conference.</li>
+								<li><strong>2008</strong>They try to raise $150,000 and are turned down by around a dozen investors.</li>
+								<li><strong>2009</strong>Airbnb joins Y Combinator, then raises a seed round led by Sequoia Capital.</li>
+								<li><strong>2020</strong>Airbnb goes public.</li>
+							</ol>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="case-detail" id="theranos">
+				<div class="container">
+					<div class="case-row">
+						<div class="case-text">
+							<span class="tag tag-fraud">Case 3 &middot; The Warning</span>
+							<h2>Theranos: What Happens When the Framework Gets Skipped</h2>
+							<p>Theranos raised roughly $700 million from investors on the promise of a blood-testing device that could run hundreds of tests from a single finger-prick of blood. The company was later found to have misrepresented what its technology could actually do, and its founder, Elizabeth Holmes, was convicted of fraud.</p>
+							<p>What stands out looking back is how much of the standard evaluation framework got skipped. The company operated under extreme secrecy, and directors and investors were largely unable to independently verify the technology, relying instead on Holmes’s own claims. It’s a reminder that every factor — team, market, product, traction — only matters if an investor can actually verify it, and that a compelling founder telling a compelling story is not the same thing as real traction.</p>
+							<h3>Through the Framework</h3>
+							<ul class="lens">
+								<li><strong>Team: famous names</strong>A board full of well-known figures, but few experts in lab testing.</li>
+								<li><strong>Market: real and huge</strong>Cheaper blood testing was a genuine need.</li>
+								<li><strong>Product: unverified</strong>Outsiders could not check whether it worked.</li>
+								<li><strong>Traction: borrowed</strong>Big partnerships built on unproven technology.</li>
+							</ul>
+						</div>
+						<div class="timeline-box">
+							<h3>Theranos Timeline</h3>
+							<ol class="timeline">
+								<li><strong>2003</strong>Elizabeth Holmes founds the company after leaving Stanford.</li>
+								<li><strong>2013</strong>Theranos testing centers open inside Walgreens stores.</li>
+								<li><strong>2015</strong>A Wall Street Journal investigation questions whether the technology works.</li>
+								<li><strong>2018</strong>The company shuts down.</li>
+								<li><strong>2022</strong>Holmes is convicted of defrauding investors.</li>
+							</ol>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="light" id="compare">
+				<div class="container">
+					<p class="eyebrow">Side by side</p>
+					<h2>The Three Cases Compared</h2>
+					<div class="table-wrap">
+						<table>
+							<caption>The three cases compared</caption>
+							<thead>
+								<tr>
+									<th scope="col">Company</th>
+									<th scope="col">Money Involved</th>
+									<th scope="col">What Investors Weighed</th>
+									<th scope="col">Outcome</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<th scope="row">Google</th>
+									<td>$25 million round (1999)</td>
+									<td>Team and technology, before a business model existed</td>
+									<td>Sequoia and Kleiner Perkins led the round; Google went public in 2004</td>
+								</tr>
+								<tr>
+									<th scope="row">Airbnb</th>
+									<td>$150,000 sought (2008)</td>
+									<td>Market size, which many investors doubted</td>
+									<td>Turned down by around a dozen investors, then grew into a company worth tens of billions</td>
+								</tr>
+								<tr>
+									<th scope="row">Theranos</th>
+									<td>Roughly $700 million raised</td>
+									<td>A compelling founder’s claims, which could not be verified</td>
+									<td>Misrepresented its technology; founder convicted of fraud</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</section>
+
+			<section>
+				<div class="container">
+					<div class="callout">
+						<h2>The Pattern Across All Three</h2>
+						<p>None of these stories are really about luck. Google shows what it looks like when investors correctly bet on a team and a product before the business model was obvious. Airbnb shows how easy it is to misjudge a market that doesn’t look like anything that came before it. And Theranos shows what happens when the whole framework — team, market, product, traction — gets replaced with a good story and a trusted name.</p>
+						<p>Put together, they’re a good argument for the evaluation framework on the <a href="how-investors-decide.html">previous page</a>: not as a formula that guarantees the right answer, but as a discipline that keeps investors from skipping the questions that actually matter.</p>
+					</div>
+				</div>
+			</section>
+
+			<section class="light" id="quiz">
+				<div class="container">
+					<p class="eyebrow">Quick check</p>
+					<h2>Can You Spot the Factor?</h2>
+					<p class="lead">Three questions to test what you learned from the cases. Pick an answer for each, then check them.</p>
+					<form class="quiz" action="#" onsubmit="checkQuiz(); return false;">
+						<fieldset class="question">
+							<legend>1. Sequoia and Kleiner Perkins invested in Google before it had a business model. What were they mostly betting on?</legend>
+							<label><input type="radio" name="q1" value="team"> The team and the product</label>
+							<label><input type="radio" name="q1" value="traction"> Strong revenue</label>
+							<label><input type="radio" name="q1" value="market"> An empty market with no competitors</label>
+							<p class="feedback" id="feedback1" aria-live="polite"></p>
+						</fieldset>
+						<fieldset class="question">
+							<legend>2. Most of the investors who passed on Airbnb in 2008 doubted its…</legend>
+							<label><input type="radio" name="q2" value="team"> Team</label>
+							<label><input type="radio" name="q2" value="market"> Market</label>
+							<label><input type="radio" name="q2" value="product"> Technology</label>
+							<p class="feedback" id="feedback2" aria-live="polite"></p>
+						</fieldset>
+						<fieldset class="question">
+							<legend>3. What was the biggest breakdown in the Theranos case?</legend>
+							<label><input type="radio" name="q3" value="market"> The market was too small</label>
+							<label><input type="radio" name="q3" value="verify"> Nobody could verify the product</label>
+							<label><input type="radio" name="q3" value="team"> The founder wasn’t persuasive enough</label>
+							<p class="feedback" id="feedback3" aria-live="polite"></p>
+						</fieldset>
+						<button type="submit">Check my answers</button>
+						<p class="feedback" id="quiz-score" aria-live="polite"></p>
+					</form>
+				</div>
+			</section>
+		</main>
+
+		<a href="#top" class="to-top" id="to-top">&uarr; Top</a>
+
+		<footer>
+			<div class="container">
+				<div class="footer-cols">
+					<div class="footer-col">
+						<h2>VC Decoded</h2>
+						<p>A plain-English guide to how venture capital works, how investors decide, and what real deals can teach us.</p>
+					</div>
+					<div class="footer-col">
+						<h2>Explore</h2>
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="how-investors-decide.html">How Investors Decide</a></li>
+							<li><a href="real-world-cases.html">Real-World Cases</a></li>
+							<li><a href="#top">Back to top</a></li>
+						</ul>
+					</div>
+					<div class="footer-col">
+						<h2>About This Project</h2>
+						<p>Built by Saahil Kapoor for IST 263 at the Syracuse University iSchool. Charts and diagrams were made for this site; photo sources are listed in the project media file. This site is for learning, not investment advice.</p>
+					</div>
+				</div>
+				<p class="copyright">&copy; 2026 Saahil Kapoor. VC Decoded is a class project for IST 263.</p>
+			</div>
+		</footer>
+		<script src="script.js"></script>
+	</body>
+</html>
